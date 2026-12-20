@@ -42,15 +42,18 @@ export const signup = async (req, res) => {
     });
 
     if (newUser) {
+      await newUser.save();
+
       // Generate JWT Token
       generateTokenAndSetCookie(newUser._id, res);
-      await newUser.save();
 
       res.status(201).json({
         _id: newUser._id,
         fullName: newUser.fullName,
         username: newUser.username,
         profilePic: newUser.profilePic,
+        createdAt: newUser.createdAt,
+        updatedAt: newUser.updatedAt,
       });
     } else {
       res.status(400).json({ error: "Invalid User Data" });
@@ -83,6 +86,8 @@ export const login = async (req, res) => {
       fullName: user.fullName,
       username: user.username,
       profilePic: user.profilePic,
+      createdAt: user.createdAt,
+      updatedAt: user.updatedAt,
     });
   } catch (error) {
     console.error("Error in login controller:", error.message);
