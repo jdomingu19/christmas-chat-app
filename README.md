@@ -14,6 +14,10 @@ npm install express dotenv cookie-parser bcryptjs mongoose socket.io jsonwebtoke
 npm install nodemon --save-dev
 ```
 
+```bash
+openssl rand -base64 32
+```
+
 ### Backend
 
 ```bash
