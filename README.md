@@ -54,4 +54,8 @@ npx tailwindcss init -p
 npm i -D daisyui@v4
 ```
 
+```bash
+npm install react-icons --save
+```
+
 ~ @jdomingu19

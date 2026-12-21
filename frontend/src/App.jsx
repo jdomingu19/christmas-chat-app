@@ -3,17 +3,17 @@
 // Frontend ~ App.jsx
 
 // ?
-import HomePage from "./components/home/HomePage.jsx";
-import LoginPage from "./components/login/LoginPage.jsx";
-import SignupPage from "./components/signup/SignupPage.jsx";
+import HomePage from "./pages/home/HomePage.jsx";
+import LoginPage from "./pages/login/LoginPage.jsx";
+import SignupPage from "./pages/signup/SignupPage.jsx";
 
 // ?
 const App = () => {
   return (
     <div className="p-4 h-screen flex items-center justify-center">
       {/* <LoginPage /> */}
-      <SignupPage />
-      {/* <HomePage /> */}
+      {/* <SignupPage /> */}
+      <HomePage />
     </div>
   );
 };
