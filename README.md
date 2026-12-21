@@ -42,4 +42,16 @@ npm create vite@latest .
 npm run dev
 ```
 
+```bash
+npm install -D tailwindcss@3 postcss autoprefixer
+```
+
+```bash
+npx tailwindcss init -p
+```
+
+```bash
+npm i -D daisyui@v4
+```
+
 ~ @jdomingu19
