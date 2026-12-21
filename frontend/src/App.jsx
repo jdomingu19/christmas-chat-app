@@ -11,9 +11,9 @@ import SignupPage from "./components/signup/SignupPage.jsx";
 const App = () => {
   return (
     <div className="p-4 h-screen flex items-center justify-center">
-      <LoginPage />
-      {/* <HomePage />
-      <SignupPage /> */}
+      {/* <LoginPage /> */}
+      <SignupPage />
+      {/* <HomePage /> */}
     </div>
   );
 };
