@@ -58,4 +58,8 @@ npm i -D daisyui@v4
 npm install react-icons --save
 ```
 
+```bash
+npm install react-router-dom
+```
+
 ~ @jdomingu19

@@ -3,7 +3,7 @@
 // Frontend ~ HomePage.jsx
 
 // ?
-import MessageContainer from "../../components/message-container/MessageContainer.jsx";
+import MessageContainer from "../../components/messages/MessageContainer.jsx";
 import SideBar from "../../components/sidebar/SideBar.jsx";
 
 // ?
