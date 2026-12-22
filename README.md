@@ -62,4 +62,8 @@ npm install react-icons --save
 npm install react-router-dom
 ```
 
+```bash
+npm install react-hot-toast
+```
+
 ~ @jdomingu19
