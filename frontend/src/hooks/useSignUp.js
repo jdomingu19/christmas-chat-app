@@ -1,16 +1,18 @@
 // Christmas Chat App ~ @jdomingu19
 // Web Development Bootcamp ~ @burakorkmez
-// Frontend ~ useSignUp.jsx
+// Frontend ~ useSignUp.js
 
 // ?
 import { useState } from "react";
 import toast from "react-hot-toast";
+import { useAuthContext } from "../context/AuthContext.jsx";
 
 /**
  *
  */
 const useSignUp = () => {
   const [loading, setLoading] = useState(false);
+  const { setAuthUser } = useAuthContext();
 
   const signUp = async ({
     fullName,
@@ -48,8 +50,10 @@ const useSignUp = () => {
       }
 
       // Save user in localStorage
+      localStorage.setItem("auth-user", JSON.stringify(data));
 
-      // Save user in context folder ?
+      // react context hook ?
+      setAuthUser(data);
     } catch (error) {
       toast.error(error.message);
     } finally {
