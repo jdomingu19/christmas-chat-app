@@ -66,4 +66,8 @@ npm install react-router-dom
 npm install react-hot-toast
 ```
 
+```bash
+npm install zustand
+```
+
 ~ @jdomingu19
