@@ -12,12 +12,11 @@ import { useAuthContext } from "../context/AuthContext.jsx";
  */
 const useGetConversations = () => {
   const [loading, setLoading] = useState(false);
-  const [conversation, setConversation] = useState([]);
-  const { setAuthUser } = useAuthContext();
+  const [conversations, setConversations] = useState([]);
 
   useEffect(() => {
     const getConversations = async () => {
-      setConversation(true);
+      setLoading(true);
       try {
         const res = await fetch("/api/users");
         const data = await res.json();
@@ -26,29 +25,19 @@ const useGetConversations = () => {
           throw new Error(data.error);
         }
 
-        setConversation(data);
+        setConversations(data);
       } catch (error) {
         toast.error(error.message);
       } finally {
         setLoading(false);
       }
     };
+
+    getConversations();
   }, []);
+
+  return { loading, conversations };
 };
 
 // ?
 export default useGetConversations;
-
-/**
- *
- * @param {*} param0
- * @returns
- */
-const handleInputErrors = ({ username, password }) => {
-  if (!username || !password) {
-    toast.error("Please, fill all the fields in.");
-    return false;
-  }
-
-  return true;
-};
