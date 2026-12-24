@@ -3,9 +3,12 @@
 // Frontend ~ Messages.jsx
 
 // ?
-import Message from "./Message";
+import Message from "./Message.jsx";
 
-// ?
+/**
+ *
+ * @returns
+ */
 const Messages = () => {
   return (
     <div className="px-4 flex-1 overflow-auto">

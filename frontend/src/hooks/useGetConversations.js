@@ -5,10 +5,10 @@
 // ?
 import { useEffect, useState } from "react";
 import { toast } from "react-hot-toast";
-import { useAuthContext } from "../context/AuthContext.jsx";
 
 /**
  *
+ * @returns
  */
 const useGetConversations = () => {
   const [loading, setLoading] = useState(false);
