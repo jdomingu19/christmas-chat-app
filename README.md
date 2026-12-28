@@ -70,4 +70,8 @@ npm install react-hot-toast
 npm install zustand
 ```
 
+```bash
+npm install socket.io-client
+```
+
 ~ @jdomingu19
