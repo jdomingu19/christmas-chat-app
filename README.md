@@ -18,6 +18,14 @@ npm install nodemon --save-dev
 openssl rand -base64 32
 ```
 
+```bash
+npm run build
+```
+
+```bash
+npm run start
+```
+
 ### Backend
 
 ```bash
