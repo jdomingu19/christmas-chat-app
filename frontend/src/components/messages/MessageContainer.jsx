@@ -2,14 +2,14 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ MessageContainer.jsx
 
-// ?
+// Load the dependencies used by this module.
 import MessageInput from "./MessageInput.jsx";
 import Messages from "./Messages.jsx";
 import useConversation from "../../store/useConversation.js";
 import { useEffect } from "react";
 import { useAuthContext } from "../../context/AuthContext.jsx";
 
-// ?
+// Render the MessageContainer component.
 const MessageContainer = () => {
   const { selectedConversation, setSelectedConversation } = useConversation();
 
@@ -53,5 +53,5 @@ const NoChatSelected = () => {
   );
 };
 
-// ?
+// Export MessageContainer for use elsewhere.
 export default MessageContainer;

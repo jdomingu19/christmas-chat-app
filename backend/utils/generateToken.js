@@ -2,10 +2,10 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Backend ~ generateToken.js
 
-// ?
+// Load the dependencies used by this module.
 import jwt from "jsonwebtoken";
 
-// ?
+// Define generateTokenAndSetCookie.
 const generateTokenAndSetCookie = (userID, res) => {
   const token = jwt.sign({ userID }, process.env.JWT_SECRET_KEY, {
     expiresIn: "15d",
@@ -19,5 +19,5 @@ const generateTokenAndSetCookie = (userID, res) => {
   });
 };
 
-// ?
+// Export generateTokenAndSetCookie for use elsewhere.
 export default generateTokenAndSetCookie;

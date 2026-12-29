@@ -2,13 +2,14 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ useLogin.js
 
-// ?
+// Load the dependencies used by this module.
 import { useState } from "react";
 import { toast } from "react-hot-toast";
 import { useAuthContext } from "../context/AuthContext.jsx";
 
 /**
- *
+ * Provide state and handlers for useLogin.
+ * @returns {object} The hook result.
  */
 const useLogin = () => {
   const [loading, setLoading] = useState(false);
@@ -44,13 +45,12 @@ const useLogin = () => {
   return { loading, login };
 };
 
-// ?
+// Export useLogin for use elsewhere.
 export default useLogin;
 
 /**
- *
- * @param {*} param0
- * @returns
+ * Provide state and handlers for handleInputErrors.
+ * @returns {object} The hook result.
  */
 const handleInputErrors = ({ username, password }) => {
   if (!username || !password) {

@@ -3,8 +3,9 @@
 // Frontend ~ MessageSkeleton.jsx
 
 /**
- *
- * @returns
+ * Render the MessageSkeleton component.
+ * @param {object} props Component props.
+ * @returns {JSX.Element} The rendered component.
  */
 const MessageSkeleton = () => {
   return (
@@ -27,5 +28,5 @@ const MessageSkeleton = () => {
   );
 };
 
-// ?
+// Export MessageSkeleton for use elsewhere.
 export default MessageSkeleton;

@@ -2,12 +2,12 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Backend ~ auth.controller.js
 
-// ?
+// Load the dependencies used by this module.
 import User from "../models/user.model.js";
 import bcrypt from "bcryptjs";
 import generateTokenAndSetCookie from "../utils/generateToken.js";
 
-// ?
+// Handle signup requests.
 export const signup = async (req, res) => {
   try {
     const { fullName, username, password, confirmPassword, gender } = req.body;
@@ -64,7 +64,7 @@ export const signup = async (req, res) => {
   }
 };
 
-// ?
+// Handle login requests.
 export const login = async (req, res) => {
   try {
     const { username, password } = req.body;
@@ -95,7 +95,7 @@ export const login = async (req, res) => {
   }
 };
 
-// ?
+// Handle logout requests.
 export const logout = (_, res) => {
   try {
     res.cookie("jwt", "", { maxAge: 0 });

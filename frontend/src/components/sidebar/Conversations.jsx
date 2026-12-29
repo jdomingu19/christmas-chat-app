@@ -2,12 +2,12 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ Conversations.jsx
 
-// ?
+// Load the dependencies used by this module.
 import Conversation from "./Conversation.jsx";
 import useGetConversations from "../../hooks/useGetConversations.js";
 import { getRandomEmoji } from "../../utils/emojis.js";
 
-// ?
+// Render the Conversations component.
 const Conversations = () => {
   const { loading, conversations } = useGetConversations();
 
@@ -29,5 +29,5 @@ const Conversations = () => {
   );
 };
 
-// ?
+// Export Conversations for use elsewhere.
 export default Conversations;

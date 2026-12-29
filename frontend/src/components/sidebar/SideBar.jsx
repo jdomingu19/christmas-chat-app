@@ -2,12 +2,12 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ SideBar.jsx
 
-// ?
+// Load the dependencies used by this module.
 import SearchInput from "./SearchInput.jsx";
 import Conversations from "./Conversations.jsx";
 import LogoutButton from "./LogoutButton.jsx";
 
-// ?
+// Render the SideBar component.
 const SideBar = () => {
   // useGetConversations();
 
@@ -21,5 +21,5 @@ const SideBar = () => {
   );
 };
 
-// ?
+// Export SideBar for use elsewhere.
 export default SideBar;

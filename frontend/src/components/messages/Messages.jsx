@@ -2,7 +2,7 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ Messages.jsx
 
-// ?
+// Load the dependencies used by this module.
 import Message from "./Message.jsx";
 import useGetMessages from "../../hooks/useGetMessages.js";
 import MessageSkeleton from "../skeletons/MessageSkeleton.jsx";
@@ -10,8 +10,9 @@ import { useEffect, useRef } from "react";
 import useListenMessages from "../../hooks/useListenMessages.js";
 
 /**
- *
- * @returns
+ * Render the Messages component.
+ * @param {object} props Component props.
+ * @returns {JSX.Element} The rendered component.
  */
 const Messages = () => {
   const { messages, loading } = useGetMessages();
@@ -45,5 +46,5 @@ const Messages = () => {
   );
 };
 
-// ?
+// Export Messages for use elsewhere.
 export default Messages;

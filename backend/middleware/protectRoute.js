@@ -2,11 +2,11 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Backend ~ protectRoute.js
 
-// ?
+// Load the dependencies used by this module.
 import jwt from "jsonwebtoken";
 import User from "../models/user.model.js";
 
-// ?
+// Define protectRoute.
 const protectRoute = async (req, res, next) => {
   try {
     const token = req.cookies.jwt;
@@ -38,5 +38,5 @@ const protectRoute = async (req, res, next) => {
   }
 };
 
-// ?
+// Export protectRoute for use elsewhere.
 export default protectRoute;

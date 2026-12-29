@@ -3,9 +3,9 @@
 // Frontend ~ extractTime.js
 
 /**
- *
- * @param {*} dataString
- * @returns
+ * Format a timestamp as hours and minutes.
+ * @param {string} dataString The timestamp to format.
+ * @returns {string} The formatted time.
  */
 export const extractTime = (dataString) => {
   const date = new Date(dataString);
@@ -15,9 +15,9 @@ export const extractTime = (dataString) => {
 };
 
 /**
- *
- * @param {*} number
- * @returns
+ * Pad a number with a leading zero when needed.
+ * @param {number} number The number to pad.
+ * @returns {string} The padded number.
  */
 const padZero = (number) => {
   return number.toString().padStart(2, "0");

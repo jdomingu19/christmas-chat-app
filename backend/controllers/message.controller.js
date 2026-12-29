@@ -2,15 +2,16 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Backend ~ message.controller.js
 
-// ?
+// Load the dependencies used by this module.
 import Conversation from "../models/conversation.model.js";
 import Message from "../models/message.model.js";
 import { getReceiverSocketID, io } from "../socket/socket.js";
 
 /**
- *
- * @param {*} req
- * @param {*} res
+ * Handle sendMessage requests.
+ * @param {import('express').Request} req The incoming request.
+ * @param {import('express').Response} res The outgoing response.
+ * @returns {Promise<void>} A promise that resolves after responding.
  */
 export const sendMessage = async (req, res) => {
   try {
@@ -45,7 +46,7 @@ export const sendMessage = async (req, res) => {
     // Use Promise.all() to run in parallel
     await Promise.all([conversation.save(), newMessage.save()]);
 
-    // ?
+    // Define receiverSocketID.
     const receiverSocketID = getReceiverSocketID(receiverID);
     if (receiverSocketID) {
       io.to(receiverSocketID).emit("newMessage", newMessage);
@@ -59,10 +60,10 @@ export const sendMessage = async (req, res) => {
 };
 
 /**
- *
- * @param {*} req
- * @param {*} res
- * @returns
+ * Handle getMessages requests.
+ * @param {import('express').Request} req The incoming request.
+ * @param {import('express').Response} res The outgoing response.
+ * @returns {Promise<void>} A promise that resolves after responding.
  */
 export const getMessages = async (req, res) => {
   try {

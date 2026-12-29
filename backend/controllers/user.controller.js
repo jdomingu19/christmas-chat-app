@@ -2,10 +2,10 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Backend ~ user.controller.js
 
-// ?
+// Load the dependencies used by this module.
 import User from "../models/user.model.js";
 
-// ?
+// Handle getUsersForSidebar requests.
 export const getUsersForSidebar = async (req, res) => {
   try {
     const loggedInUserID = req.user._id;

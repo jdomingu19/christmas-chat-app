@@ -2,14 +2,15 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ MessageInput.jsx
 
-// ?
+// Load the dependencies used by this module.
 import { FiSend } from "react-icons/fi";
 import useSendMessage from "../../hooks/useSendMessage.js";
 import { useState } from "react";
 
 /**
- *
- * @returns
+ * Render the MessageInput component.
+ * @param {object} props Component props.
+ * @returns {JSX.Element} The rendered component.
  */
 const MessageInput = () => {
   const [message, setMessage] = useState("");
@@ -47,5 +48,5 @@ const MessageInput = () => {
   );
 };
 
-// ?
+// Export MessageInput for use elsewhere.
 export default MessageInput;

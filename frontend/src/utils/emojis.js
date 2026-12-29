@@ -3,7 +3,7 @@
 // Frontend ~ emojis.js
 
 /**
- *
+ * A collection of emojis available for conversations.
  */
 export const emojiList = [
   "🎓",
@@ -65,8 +65,8 @@ export const emojiList = [
 ];
 
 /**
- *
- * @returns
+ * Select a random emoji.
+ * @returns {string} A randomly selected emoji.
  */
 export const getRandomEmoji = () => {
   return emojiList[Math.floor(Math.random() * emojiList.length)];

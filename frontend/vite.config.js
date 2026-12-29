@@ -2,7 +2,7 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ vite.config.js
 
-// ?
+// Load the dependencies used by this module.
 import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
 

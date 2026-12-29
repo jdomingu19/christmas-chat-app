@@ -2,10 +2,10 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Backend ~ user.model.js
 
-// ?
+// Load the dependencies used by this module.
 import mongoose from "mongoose";
 
-// ?
+// Define the user schema.
 const userSchema = new mongoose.Schema(
   {
     fullName: {
@@ -35,8 +35,8 @@ const userSchema = new mongoose.Schema(
   { timestamps: true }, // createdAt, updatedAt
 );
 
-// ?
+// Define User.
 const User = mongoose.model("User", userSchema);
 
-// ?
+// Export User for use elsewhere.
 export default User;

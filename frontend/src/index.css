@@ -2,12 +2,12 @@
 /* Web Development Bootcamp ~ @burakorkmez */
 /* Frontend ~ index.css */
 
-/* ? */
+/* Load Tailwind's base, component and utility styles. */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* ? */
+/* Apply the full-page Christmas background. */
 body {
   background:
     linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("/bg.png");
@@ -16,7 +16,7 @@ body {
   background-position: center;
 }
 
-/* ? */
+/* Style the browser scrollbar. */
 ::-webkit-scrollbar {
   width: 8px;
 }
@@ -34,7 +34,7 @@ body {
   background: #242424;
 }
 
-/* ? */
+/* Define the message shake animation. */
 .shake {
   animation: shake 0.82s cubic-bezier(0.36, 0.07, 0.19, 0.97) 0.2s both;
   transform: translate3d(0, 0, 0);

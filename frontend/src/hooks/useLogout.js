@@ -2,13 +2,14 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ useLogout.js
 
-// ?
+// Load the dependencies used by this module.
 import { useState } from "react";
 import { toast } from "react-hot-toast";
 import { useAuthContext } from "../context/AuthContext.jsx";
 
 /**
- *
+ * Provide state and handlers for useLogout.
+ * @returns {object} The hook result.
  */
 const useLogout = () => {
   const [loading, setLoading] = useState(false);
@@ -41,5 +42,5 @@ const useLogout = () => {
   return { loading, logout };
 };
 
-// ?
+// Export useLogout for use elsewhere.
 export default useLogout;

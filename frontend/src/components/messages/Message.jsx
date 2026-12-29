@@ -2,15 +2,15 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ Message.jsx
 
-// ?
+// Load the dependencies used by this module.
 import { useAuthContext } from "../../context/AuthContext.jsx";
 import useConversation from "../../store/useConversation.js";
 import { extractTime } from "../../utils/extractTime.js";
 
 /**
- *
- * @param {*} param0
- * @returns
+ * Render the Message component.
+ * @param {object} props Component props.
+ * @returns {JSX.Element} The rendered component.
  */
 const Message = ({ message }) => {
   const { authUser } = useAuthContext();
@@ -26,7 +26,7 @@ const Message = ({ message }) => {
 
   return (
     <div className={`chat ${chatClassName}`}>
-      {/* ? */}
+      {/* Render the sender's avatar. */}
       <div className="chat-image avatar">
         <div className="w-10 rounded-full">
           <img
@@ -36,7 +36,7 @@ const Message = ({ message }) => {
         </div>
       </div>
 
-      {/* ? */}
+      {/* Render the message bubble. */}
       <div
         className={`chat-bubble text-white ${bubleBgColor} ${shakeClass} pb-2`}
       >
@@ -49,5 +49,5 @@ const Message = ({ message }) => {
   );
 };
 
-// ?
+// Export Message for use elsewhere.
 export default Message;

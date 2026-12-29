@@ -2,14 +2,14 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ useSendMessage.js
 
-// ?
+// Load the dependencies used by this module.
 import { useState } from "react";
 import { toast } from "react-hot-toast";
 import useConversation from "../store/useConversation.js";
 
 /**
- *
- * @returns
+ * Provide state and handlers for useSendMessage.
+ * @returns {object} The hook result.
  */
 const useSendMessage = () => {
   const [loading, setLoading] = useState(false);
@@ -41,5 +41,5 @@ const useSendMessage = () => {
   return { sendMessage, loading };
 };
 
-// ?
+// Export useSendMessage for use elsewhere.
 export default useSendMessage;

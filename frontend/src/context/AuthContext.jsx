@@ -2,27 +2,28 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ AuthContext.jsx
 
-// ?
+// Load the dependencies used by this module.
 import { useContext, useState } from "react";
 import { createContext } from "react";
 
 /**
- *
+ * Share authentication state across the application.
  */
 export const AuthContext = createContext();
 
 /**
- *
- * @returns
+ * Access the authentication context.
+ * @returns {object} The current context value.
  */
 export const useAuthContext = () => {
   return useContext(AuthContext);
 };
 
 /**
- *
- * @param {*} param0
- * @returns
+ * Provide shared auth context.
+ * @param {object} props Component props.
+ * @param {React.ReactNode} props.children Child components.
+ * @returns {JSX.Element} The context provider.
  */
 export const AuthContextProvider = ({ children }) => {
   const [authUser, setAuthUser] = useState(

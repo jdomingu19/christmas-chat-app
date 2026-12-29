@@ -2,11 +2,11 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ LogoutButton.jsx
 
-// ?
+// Load the dependencies used by this module.
 import { BiLogOut } from "react-icons/bi";
 import useLogout from "../../hooks/useLogout.js";
 
-// ?
+// Render the LogoutButton component.
 const LogoutButton = () => {
   const { loading, logout } = useLogout();
 
@@ -24,5 +24,5 @@ const LogoutButton = () => {
   );
 };
 
-// ?
+// Export LogoutButton for use elsewhere.
 export default LogoutButton;

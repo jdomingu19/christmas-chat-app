@@ -2,13 +2,13 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ useGetConversations.js
 
-// ?
+// Load the dependencies used by this module.
 import { useEffect, useState } from "react";
 import { toast } from "react-hot-toast";
 
 /**
- *
- * @returns
+ * Provide state and handlers for useGetConversations.
+ * @returns {object} The hook result.
  */
 const useGetConversations = () => {
   const [loading, setLoading] = useState(false);
@@ -39,5 +39,5 @@ const useGetConversations = () => {
   return { loading, conversations };
 };
 
-// ?
+// Export useGetConversations for use elsewhere.
 export default useGetConversations;

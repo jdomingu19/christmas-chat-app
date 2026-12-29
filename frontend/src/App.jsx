@@ -2,7 +2,7 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ App.jsx
 
-// ?
+// Load the dependencies used by this module.
 import { Navigate, Route, Routes } from "react-router-dom";
 import { Toaster } from "react-hot-toast";
 import HomePage from "./pages/home/HomePage.jsx";
@@ -10,7 +10,7 @@ import LoginPage from "./pages/login/LoginPage.jsx";
 import SignUpPage from "./pages/signup/SignUpPage.jsx";
 import { useAuthContext } from "./context/AuthContext.jsx";
 
-// ?
+// Define App.
 const App = () => {
   const { authUser } = useAuthContext();
   return (
@@ -34,5 +34,5 @@ const App = () => {
   );
 };
 
-// ?
+// Export App for use elsewhere.
 export default App;

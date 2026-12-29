@@ -2,10 +2,10 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Backend ~ connectToMongoDB.js
 
-// ?
+// Load the dependencies used by this module.
 import mongoose from "mongoose";
 
-// ?
+// Define connectToMongoDB.
 const connectToMongoDB = async () => {
   try {
     await mongoose.connect(process.env.MONGODB_URI);
@@ -15,5 +15,5 @@ const connectToMongoDB = async () => {
   }
 };
 
-// ?
+// Export connectToMongoDB for use elsewhere.
 export default connectToMongoDB;

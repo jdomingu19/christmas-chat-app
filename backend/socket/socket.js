@@ -2,18 +2,18 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Backend ~ socket.js
 
-// ?
+// Load the dependencies used by this module.
 import { Server } from "socket.io";
 import http from "http";
 import express from "express";
 
-// ?
+// Define app.
 const app = express();
 
-// ?
+// Define server.
 const server = http.createServer(app);
 
-// ?
+// Define io.
 const io = new Server(server, {
   cors: {
     origin: ["http://localhost:5173"],
@@ -21,7 +21,7 @@ const io = new Server(server, {
   },
 });
 
-// ?
+// Handle Socket.IO connections and online-user updates.
 io.on("connection", (socket) => {
   console.log("[Socket.IO] User connected", socket.id);
 
@@ -39,16 +39,16 @@ io.on("connection", (socket) => {
 });
 
 /**
- *
- * @param {*} receiverID
- * @returns
+ * Get the socket identifier for a receiver.
+ * @param {string} receiverID The receiver's user identifier.
+ * @returns {string|undefined} The receiver's socket identifier.
  */
 export const getReceiverSocketID = (receiverID) => {
   return userSocketMap[receiverID];
 };
 
-// ?
+// Define userSocketMap.
 const userSocketMap = {}; // ~ { userID: socketID }
 
-// ?
+// Export the shared Socket.IO instances.
 export { app, io, server };

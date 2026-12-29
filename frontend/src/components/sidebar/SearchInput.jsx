@@ -2,7 +2,7 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ SearchInput.jsx
 
-// ?
+// Load the dependencies used by this module.
 import { useState } from "react";
 import { MdPersonSearch } from "react-icons/md";
 import useConversation from "../../store/useConversation.js";
@@ -10,8 +10,9 @@ import useGetConversations from "../../hooks/useGetConversations.js";
 import toast from "react-hot-toast";
 
 /**
- *
- * @returns
+ * Render the SearchInput component.
+ * @param {object} props Component props.
+ * @returns {JSX.Element} The rendered component.
  */
 const SearchInput = () => {
   const [search, setSearch] = useState("");
@@ -53,5 +54,5 @@ const SearchInput = () => {
   );
 };
 
-// ?
+// Export SearchInput for use elsewhere.
 export default SearchInput;
