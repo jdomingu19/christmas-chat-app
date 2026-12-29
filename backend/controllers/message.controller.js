@@ -5,8 +5,13 @@
 // ?
 import Conversation from "../models/conversation.model.js";
 import Message from "../models/message.model.js";
+import { getReceiverSocketID } from "../socket/socket.js";
 
-// ?
+/**
+ *
+ * @param {*} req
+ * @param {*} res
+ */
 export const sendMessage = async (req, res) => {
   try {
     const { message } = req.body;
@@ -33,14 +38,18 @@ export const sendMessage = async (req, res) => {
       conversation.messages.push(newMessage._id);
     }
 
-    // todo: add socket.io real-time chatting functionality
-
     // These sentences don't run in parallel
     // await conversation.save();
     // await newMessage.save();
 
-    // Use Promise.all() to run en parallel
+    // Use Promise.all() to run in parallel
     await Promise.all([conversation.save(), newMessage.save()]);
+
+    // ?
+    const receiverSocketID = getReceiverSocketID(receiverID);
+    if (receiverSocketID) {
+      io.to(receiverSocketID).emit("newMessage", newMessage);
+    }
 
     res.status(201).json(newMessage);
   } catch (error) {
@@ -49,7 +58,12 @@ export const sendMessage = async (req, res) => {
   }
 };
 
-// ?
+/**
+ *
+ * @param {*} req
+ * @param {*} res
+ * @returns
+ */
 export const getMessages = async (req, res) => {
   try {
     const { id: userToChatID } = req.params;

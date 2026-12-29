@@ -31,14 +31,24 @@ io.on("connection", (socket) => {
 
   io.emit("getOnlineUsers", Object.keys(userSocketMap));
 
-  socket.on("disconnected", () => {
+  socket.on("disconnect", () => {
     console.log("[Socket.IO] User disconnected", socket.id);
     delete userSocketMap[userID];
     io.emit("getOnlineUsers", Object.keys(userSocketMap));
   });
 });
 
-const userSocketMap = {};
+/**
+ *
+ * @param {*} receiverID
+ * @returns
+ */
+export const getReceiverSocketID = (receiverID) => {
+  return userSocketMap[receiverID];
+};
+
+// ?
+const userSocketMap = {}; // ~ { userID: socketID }
 
 // ?
 export { app, io, server };
