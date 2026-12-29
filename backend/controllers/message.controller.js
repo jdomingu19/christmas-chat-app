@@ -5,7 +5,7 @@
 // ?
 import Conversation from "../models/conversation.model.js";
 import Message from "../models/message.model.js";
-import { getReceiverSocketID } from "../socket/socket.js";
+import { getReceiverSocketID, io } from "../socket/socket.js";
 
 /**
  *
