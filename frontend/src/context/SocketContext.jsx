@@ -32,11 +32,14 @@ export const SocketContextProvider = ({ children }) => {
 
   useEffect(() => {
     if (authUser) {
-      const socket = io("http://localhost:8000", {
-        query: {
-          userID: authUser._id,
+      const socket = io(
+        import.meta.env.DEV ? "http://localhost:8000" : undefined,
+        {
+          query: {
+            userID: authUser._id,
+          },
         },
-      });
+      );
 
       setSocket(socket);
 
