@@ -3,7 +3,10 @@
 A festive **full-stack real-time chat application** built with the MERN stack and Socket.io. Sign in, spot who's online and send messages instantly, all wrapped in a warm, seasonal interface.
 
 <!-- Replace with your screenshot -->
-<img width="1281" height="644" alt="screenshot" src="PASTE_YOUR_SCREENSHOT_URL_HERE" />
+<img width="1293" height="648" alt="image" src="https://github.com/user-attachments/assets/f0593289-3a06-4c7a-9605-8488987cc9a4" />
+<img width="1297" height="646" alt="image" src="https://github.com/user-attachments/assets/a49fa279-344d-4e6b-992a-c28b2847f55f" />
+<img width="1298" height="646" alt="image" src="https://github.com/user-attachments/assets/5b822d00-0c80-42ed-a377-bb72fb4cbcc3" />
+<img width="1291" height="649" alt="image" src="https://github.com/user-attachments/assets/89955d21-9e67-4288-a4f2-dc56f281bbc7" />
 
 ## Tech Stack ⚙️
 
